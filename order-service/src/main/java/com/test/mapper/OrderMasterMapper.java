@@ -21,7 +21,7 @@ public interface OrderMasterMapper extends BaseMapper<OrderMaster> {
             "<if test='buyerId != null'>",
             "AND buyer_openid = #{buyerId}",
             "</if>",
-            "<script>"
+            "</script>"
     })
     int cancelIfPending(@Param("orderId") String orderId, @Param("buyerId") Integer buyerId);
 }
